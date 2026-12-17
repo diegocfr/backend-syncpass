@@ -1,0 +1,9 @@
+# Copiar como application-local.yml y completar con los datos de Neon (Connect -> Java).
+# El mismo jwt.secret en los 3 microservicios: 64 caracteres hexadecimales (32 bytes).
+spring:
+  datasource:
+    url: jdbc:postgresql://<host>.neon.tech/neondb?sslmode=require
+    username: neondb_owner
+    password: <clave>
+jwt:
+  secret: <64 caracteres hexadecimales>

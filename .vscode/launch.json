@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ms-autenticacion (8081)",
+            "request": "launch",
+            "mainClass": "cl.syncpass.ms.autenticacion.MsAutenticacionApplication",
+            "projectName": "ms-autenticacion",
+            "cwd": "${workspaceFolder}/ms-autenticacion"
+        },
+        {
+            "type": "java",
+            "name": "ms-actividades (8082)",
+            "request": "launch",
+            "mainClass": "cl.syncpass.ms.actividades.MsActividadesApplication",
+            "projectName": "ms-actividades",
+            "cwd": "${workspaceFolder}/ms-actividades"
+        },
+        {
+            "type": "java",
+            "name": "ms-sincronizacion (8083)",
+            "request": "launch",
+            "mainClass": "cl.syncpass.ms.sincronizacion.MsSincronizacionApplication",
+            "projectName": "ms-sincronizacion",
+            "cwd": "${workspaceFolder}/ms-sincronizacion"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Levantar los 3 microservicios",
+            "configurations": [
+                "ms-autenticacion (8081)",
+                "ms-actividades (8082)",
+                "ms-sincronizacion (8083)"
+            ],
+            "stopAll": true
+        }
+    ]
+}

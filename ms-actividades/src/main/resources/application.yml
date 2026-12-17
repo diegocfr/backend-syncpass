@@ -1,0 +1,29 @@
+server:
+  port: ${PORT:8082}
+spring:
+  application:
+    name: ms-actividades
+  profiles:
+    default: local
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    show-sql: false
+    properties:
+      hibernate:
+        default_schema: actividades
+        hbm2ddl:
+          create_namespaces: true
+jwt:
+  secret: ${JWT_SECRET}
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

@@ -1,0 +1,31 @@
+server:
+  port: ${PORT:8083}
+spring:
+  application:
+    name: ms-sincronizacion
+  profiles:
+    default: local
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    show-sql: false
+    properties:
+      hibernate:
+        default_schema: sincronizacion
+        hbm2ddl:
+          create_namespaces: true
+jwt:
+  secret: ${JWT_SECRET}
+app:
+  max-lote: 500
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
